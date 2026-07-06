@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Mihai 👋
 
-<!--
-**NMihai06/NMihai06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer with 9+ years of experience building and maintaining web applications.
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Vue.js
+- JavaScript
+- Vuex
+- SCSS
+- PHP
+- MySQL
+
+## Currently learning
+
+- TypeScript
+- Vue 3
+- Composition API
+- React
+
+## Connect
+
+- LinkedIn
